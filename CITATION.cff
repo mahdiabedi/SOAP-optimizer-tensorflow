@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the SOAP paper (Vyas et al., ICLR 2025)."
+type: software
+title: "SOAP optimizer for TensorFlow"
+abstract: >-
+  An independent, single-file TensorFlow implementation of the SOAP optimizer
+  (ShampoO with Adam in the Preconditioner eigenbasis) for custom training loops,
+  compatible with XLA, with a physics-informed neural network (PINN) example.
+authors:
+  - family-names: Abedi
+    given-names: M. M.
+    orcid: "https://orcid.org/0000-0001-6937-0243"
+    affiliation: "Basque Center for Applied Mathematics (BCAM)"
+repository-code: "https://github.com/mahdiabedi/SOAP-optimizer-tensorflow"
+date-released: "2026-12-18"
+keywords:
+  - SOAP
+  - optimizer
+  - TensorFlow
+  - Keras
+  - Shampoo
+  - second-order optimization
+  - physics-informed neural networks
+references:
+  - type: conference-paper
+    title: "SOAP: Improving and Stabilizing Shampoo using Adam"
+    authors:
+      - family-names: Vyas
+        given-names: Nikhil
+      - family-names: Morwani
+        given-names: Depen
+      - family-names: Zhao
+        given-names: Rosie
+      - family-names: Kwun
+        given-names: Mujin
+      - family-names: Shapira
+        given-names: Itai
+      - family-names: Brandfonbrener
+        given-names: David
+      - family-names: Janson
+        given-names: Lucas
+      - family-names: Kakade
+        given-names: Sham
+    collection-title: "International Conference on Learning Representations (ICLR)"
+    year: 2025
+    url: "https://arxiv.org/abs/2409.11321"
